@@ -146,11 +146,11 @@ export default function Page() {
           title="What Our Guests Are Saying"
           description="Hear from our delighted customers who've experienced the ZINGER difference. Their words affirm our dedication to crispy perfection, luxury speed, and unforgettable taste."
           testimonials={[
-            { id: "1", name: "Nour Sayed", role: "Marketing Manager", company: "Innovate Egypt", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/delicious-corn-dog-meal_52683-86633.jpg", imageAlt: "Customer eating crispy chicken" },
-            { id: "2", name: "Tarek Hassan", role: "Software Engineer", company: "Tech Solutions", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-burger-ingredients-cutting-board_23-2148235076.jpg", imageAlt: "Gourmet burger" },
-            { id: "3", name: "Fatma Mahmoud", role: "University Student", company: "Minya University", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/top-view-chicken-with-dough-pasta-dish-dark-surface-color-meal-pasta-dish_140725-82184.jpg", imageAlt: "Italian pasta dish" },
-            { id: "4", name: "Karim Adel", role: "Business Owner", company: "Local Retail", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/delicious-epic-food-presentation_23-2151888644.jpg", imageAlt: "Freshly baked pizza" },
-            { id: "5", name: "Mona El-Said", role: "Homemaker", company: "Family Gatherings", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/high-angle-french-fries-paper-with-sauce_23-2148701493.jpg", imageAlt: "Golden french fries" }
+            { name: "Nour Sayed", role: "Marketing Manager", company: "Innovate Egypt", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/delicious-corn-dog-meal_52683-86633.jpg", imageAlt: "Customer eating crispy chicken" },
+            { name: "Tarek Hassan", role: "Software Engineer", company: "Tech Solutions", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-burger-ingredients-cutting-board_23-2148235076.jpg", imageAlt: "Gourmet burger" },
+            { name: "Fatma Mahmoud", role: "University Student", company: "Minya University", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/top-view-chicken-with-dough-pasta-dish-dark-surface-color-meal-pasta-dish_140725-82184.jpg", imageAlt: "Italian pasta dish" },
+            { name: "Karim Adel", role: "Business Owner", company: "Local Retail", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/delicious-epic-food-presentation_23-2151888644.jpg", imageAlt: "Freshly baked pizza" },
+            { name: "Mona El-Said", role: "Homemaker", company: "Family Gatherings", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/high-angle-french-fries-paper-with-sauce_23-2148701493.jpg", imageAlt: "Golden french fries" }
           ]}
           gridVariant="uniform-all-items-equal"
           animationType="slide-up"
