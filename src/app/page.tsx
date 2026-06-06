@@ -60,7 +60,6 @@ export default function Page() {
           imageSrc="http://img.b2bpic.net/free-photo/delicious-sandwich-fries-arrangemetn_23-2149235927.jpg"
           imageAlt="Crispy Zinger food plate with cinematic lighting"
           showBlur={true}
-          useInvertedBackground={false}
           avatars={[
             { src: "http://img.b2bpic.net/free-photo/smiling-man-with-shopping-bags_329181-5055.jpg", alt: "Customer 1" },
             { src: "http://img.b2bpic.net/free-photo/beautiful-young-female-with-hair-bun-having-joyful-look-smiling-cheerfully-happy-with-some-positive-news_273609-9042.jpg", alt: "Customer 2" },
